@@ -1,6 +1,6 @@
 # Planner
 
-A local desktop planner: to-dos, notebooks, note pages, habit trackers and a focus timer.
+A local desktop planner: to-dos, notebooks, note pages, habit trackers and a focus timer, contains containers for headers, icons and a cosmetic sidebar.
 
 ## Run
 
