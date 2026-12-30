@@ -1,0 +1,20 @@
+/* Window layout and common controls */
+* { box-sizing: border-box; }
+body { margin: 0; height: 100vh; display: grid; grid-template: auto minmax(0, 1fr) / 240px minmax(0, 1fr) 10vw; gap: 8px; padding: 6px; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
+/* the glass frame shared by every window */
+.glass { min-width: 0; min-height: 0; border-radius: 8px; color: var(--ink); box-shadow: 0 0 0 1px rgb(0 0 0 / 0.6), inset 0 0 0 1px rgb(255 255 255 / 0.3);
+  background: linear-gradient(112deg, transparent 18%, rgb(255 255 255 / 0.1) 20%, transparent 24%, transparent 44%, rgb(255 255 255 / 0.07) 47%, transparent 55%), linear-gradient(rgb(var(--tint) / 0.35), rgb(var(--tint) / 0.35)), var(--panel); }
+.main-window { display: flex; padding: 8px; }
+main { flex: 1; min-width: 0; overflow: auto; padding: 40px 4vw; background: var(--bg); border: 1px solid rgb(0 0 0 / 0.55); }
+button, input, select, textarea { font: inherit; color: inherit; background: none; border: 0; border-radius: 10px; padding: 5px 9px; }
+button { cursor: pointer; text-align: left; }
+button:hover, .on { background: var(--line); }
+input, select { border: 1px solid var(--line); }
+input, progress { accent-color: var(--acc); }
+input[type="checkbox"] { width: 18px; height: 18px; flex: none; }
+h1 { margin: 0 0 16px; }
+.title { font-size: 2rem; font-weight: 800; border: 0; width: 100%; }
+.row { display: flex; align-items: center; gap: 8px; margin: 4px 0; flex-wrap: wrap; }
+.grow { flex: 1; min-width: 0; }
+.done { text-decoration: line-through; color: var(--mute); }
+.muted { color: var(--mute); }

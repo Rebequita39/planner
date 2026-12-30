@@ -1,0 +1,7 @@
+/* Right panel */
+#rightbar { display: flex; flex-direction: column; gap: 6px; padding: 8px; min-height: 0; min-width: 0; }
+.media { flex: 1; min-height: 0; position: relative; overflow: hidden; container-type: size; border: 1px solid rgb(0 0 0 / 0.4); background: var(--bg); }
+.media img { position: absolute; top: 50%; left: 50%; width: 100cqw; height: 100cqh; object-fit: cover; }
+.media img.side { width: 100cqh; height: 100cqw; }
+#rightbar button { text-align: center; background: var(--bg); color: var(--ink); padding: 3px; font-size: 12px; }
+

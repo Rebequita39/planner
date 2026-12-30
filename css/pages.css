@@ -1,0 +1,20 @@
+/* Note pages */
+
+textarea {
+  width: 100%;
+  resize: none;
+  overflow: hidden;
+  display: block;
+  padding: 3px 0;
+}
+.h textarea {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+.quote {
+  border-left: 4px solid var(--acc);
+  padding-left: 12px;
+}
+.muted {
+  color: var(--mute);
+}

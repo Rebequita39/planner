@@ -1,0 +1,12 @@
+/* Side panel and its glossy tab buttons */
+aside { display: flex; flex-direction: column; gap: 8px; padding: 8px; overflow: auto; }
+aside h2 { margin: 0 4px; font-size: 14px; font-weight: 400; }
+aside .glossy {
+  --light: oklch(75% var(--sat) var(--hue) / 0.8); --dark: oklch(45% var(--sat) var(--hue) / 0.75);
+  position: relative; flex: none; padding: 0.6em 1em; text-align: center; font-weight: 700; color: oklch(15% 0.1 var(--hue)); border: 1px solid var(--light); border-radius: 14px; box-shadow: 0 4px 4px rgb(0 0 0 / 0.4); transition: all 0.3s;
+  background: radial-gradient(farthest-corner at bottom center, rgb(255 255 255 / 0.7), transparent), linear-gradient(var(--dark), var(--light)); }
+.glossy::before, .glossy::after { content: ""; position: absolute; border-radius: inherit; pointer-events: none; }
+.glossy::before { inset: 0; background: linear-gradient(120deg, transparent 30%, rgb(255 255 255 / 0.35) 45%, transparent 70%); }
+.glossy::after { top: 4%; left: 0.75em; right: 0.75em; height: 40%; background: linear-gradient(rgb(255 255 255 / 0.8), rgb(255 255 255 / 0.1)); }
+aside .glossy:hover { transform: translateY(-1px); }
+aside .glossy.on { box-shadow: 0 0 0 2px #fff, 0 0 10px 3px var(--light); }

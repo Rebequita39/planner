@@ -1,0 +1,21 @@
+/* All colors and fonts. hue/sat = buttons, tint/panel = glass, paper = notebook pages */
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap");
+:root {
+  --bg: #fffafc; --ink: #47324a; --mute: #8d7390; --line: #f1d5e3; --acc: #c2487f;
+  --hue: 5; --sat: 0.2; --tint: 232 110 160; --panel: #f6dbe6; --paper: #fffdf6;
+  --font: "Segoe UI", Tahoma, Geneva, Verdana, system-ui, sans-serif;
+}
+:root[data-theme="mint"] { --bg: #f8fffb; --ink: #23443a; --mute: #5d8074; --line: #c6e6d8; --acc: #21805f; --hue: 165; --sat: 0.14; --tint: 80 180 140; --panel: #d8eee4; --paper: #fbfffd; }
+:root[data-theme="lavender"] { --bg: #fbfaff; --ink: #362f55; --mute: #756d99; --line: #dbd3f4; --acc: #6c55c4; --hue: 295; --sat: 0.16; --tint: 140 115 215; --panel: #e3ddf6; --paper: #fdfcff; }
+:root[data-theme="night"] { --bg: #211206; --ink: #fda9cf; --mute: #e9bfd4; --line: #5e3a46; --acc: #e58ab8; --tint: 150 70 100; --panel: #2b1a18; --paper: #2e1d14; color-scheme: dark; }
+:root[data-theme="vamp"] {
+  --bg: #121012; --ink: #e4dcdc; --mute: #9d9193; --line: #3f2a30; --acc: #a3152d; --tint: 90 20 35; --panel: #1d1a1d; --paper: #1a171a;
+  --font: "EB Garamond", Garamond, "Noto Serif", serif; color-scheme: dark;
+}
+/* Vamp is flat, matte and rectangular */
+:root[data-theme="vamp"] :is(button, input, select, .glass, .search > div, .card, .leaf, .cover, .icon, .year button) { border-radius: 2px; }
+:root[data-theme="vamp"] .glass { background: var(--panel); }
+:root[data-theme="vamp"] aside .glossy { color: var(--ink); background: #2a2428; border-color: #5c1e2b; box-shadow: none; text-shadow: none; transform: none; }
+:root[data-theme="vamp"] aside .glossy:hover { border-color: var(--acc); }
+:root[data-theme="vamp"] aside .glossy.on { background: #6d0f20; border-color: var(--acc); }
+:root[data-theme="vamp"] .glossy::before, :root[data-theme="vamp"] .glossy::after { display: none; }
